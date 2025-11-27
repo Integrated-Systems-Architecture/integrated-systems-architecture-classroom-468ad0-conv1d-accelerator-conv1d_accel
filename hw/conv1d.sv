@@ -1,4 +1,3 @@
-//ciao
 // Copyright 2024 Politecnico di Torino.
 // Copyright and related rights are licensed under the Solderpad Hardware
 // License, Version 2.0 (the "License"); you may not use this file except in
